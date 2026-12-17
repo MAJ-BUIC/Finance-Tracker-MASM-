@@ -41,6 +41,3 @@ The code stores transaction records in memory during program execution. Records 
 
 ## Developer
 Muhammad Ahub Javed and Mutahir Awan
-
-## Version
-5.2 – Ledger Edition
